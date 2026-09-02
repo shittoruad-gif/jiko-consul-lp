@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交通事故コンサルティング｜株式会社しっとる</title>
+<meta name="description" content="整骨院・接骨院向けの交通事故コンサルティング。保険会社対応と患者教育を、最初の電話から施術開始まで通しでお教えします。">
+<meta name="robots" content="index,follow">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E2A38; --ink2:#12384A; --teal:#0E8388; --teal-deep:#0A6A6E;
+  --orange:#F39A4A; --orange-dark:#DC8636;
+  --text:#1A2233; --muted:#5B6472; --line:#E4E9EC;
+  --bg:#F4F8F9; --white:#fff;
+  --radius:16px; --shadow:0 10px 30px rgba(14,42,56,.10); --maxw:1040px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--text);background:var(--white);
+  line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+@media(max-width:380px){.wrap{padding:0 16px}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+  background:linear-gradient(180deg,#F7A75E,var(--orange));color:#fff;font-weight:700;
+  padding:1.05em 2.2em;border-radius:999px;box-shadow:0 8px 22px rgba(243,154,74,.34);
+  transition:transform .2s ease,box-shadow .2s ease;font-size:1.02rem;max-width:100%}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(243,154,74,.42)}
+.btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.6);color:#fff;box-shadow:none}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--ink) 0%,var(--ink2) 62%,var(--teal-deep) 100%);
+  color:#fff;padding:92px 0 84px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;
+  border-radius:50%;background:rgba(14,131,136,.32)}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{font-size:.82rem;letter-spacing:.16em;color:var(--orange);font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(1.9rem,5.4vw,3.1rem);font-weight:900;line-height:1.42;letter-spacing:.01em}
+.hero .sub{margin-top:22px;font-size:clamp(.98rem,2.4vw,1.12rem);color:#D6E4E8;max-width:38em}
+.hero .cta{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* sections */
+section{padding:78px 0}
+.sec-head{text-align:center;margin-bottom:48px}
+.sec-head .label{font-size:.78rem;letter-spacing:.18em;color:var(--teal);font-weight:700}
+.sec-head h2{margin-top:12px;font-size:clamp(1.42rem,4vw,2.05rem);font-weight:900;line-height:1.5}
+.sec-head p{margin-top:14px;color:var(--muted);font-size:.98rem}
+.bg-soft{background:var(--bg)}
+
+.cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;box-shadow:var(--shadow)}
+.card h3{font-size:1.06rem;font-weight:700;margin-bottom:12px;color:var(--ink);line-height:1.6}
+.card p{color:var(--muted);font-size:.94rem}
+.num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;
+  background:var(--teal);color:#fff;font-weight:700;font-size:.94rem;margin-bottom:16px}
+
+/* stats */
+.stats{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.stat{background:#fff;border-radius:var(--radius);padding:32px 24px;text-align:center;box-shadow:var(--shadow)}
+.stat .big{font-size:clamp(1.5rem,4.4vw,2.05rem);font-weight:900;color:var(--teal);line-height:1.35}
+.stat .cap{margin-top:12px;color:var(--muted);font-size:.9rem}
+
+/* steps */
+.steps{display:grid;gap:14px}
+.step{display:flex;gap:18px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:22px 24px}
+.step .n{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem}
+.step h4{font-size:1rem;font-weight:700;color:var(--ink);line-height:1.6}
+.step p{color:var(--muted);font-size:.92rem;margin-top:4px}
+
+/* table */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;min-width:520px;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+th,td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:.95rem}
+th{background:var(--ink);color:#fff;font-weight:700;white-space:nowrap}
+td.num-cell{text-align:right;font-weight:700;color:var(--ink);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+
+/* voices */
+.voices{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.voice{background:#fff;border-left:4px solid var(--teal);border-radius:0 12px 12px 0;
+  padding:22px 24px;box-shadow:var(--shadow);font-size:.95rem;color:var(--text)}
+
+/* policy */
+.policy{background:var(--ink);color:#fff;border-radius:var(--radius);padding:38px 34px}
+.policy h3{font-size:1.14rem;font-weight:700;margin-bottom:20px}
+.policy li{list-style:none;padding-left:28px;position:relative;margin-bottom:14px;color:#D6E4E8;font-size:.96rem}
+.policy li::before{content:"";position:absolute;left:0;top:.72em;width:12px;height:12px;
+  border-radius:50%;background:var(--orange)}
+
+/* cta */
+.cta-band{background:linear-gradient(160deg,var(--teal-deep),var(--ink));color:#fff;text-align:center}
+.cta-band h2{font-size:clamp(1.4rem,4vw,2rem);font-weight:900;line-height:1.55}
+.cta-band p{margin-top:18px;color:#D6E4E8}
+.cta-band .btn{margin-top:32px}
+
+footer{background:var(--ink);color:#96A8B2;padding:34px 0;text-align:center;font-size:.86rem}
+.note{color:var(--muted);font-size:.84rem;margin-top:18px;line-height:1.8}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">整骨院・接骨院・鍼灸院の院長先生へ</p>
+    <h1>「1部位でお願いします」<br>その電話で、決めていませんか。</h1>
+    <p class="sub">交通事故の保険会社対応と患者教育を、最初のお電話から施術開始まで通しでお教えします。診断書に書かれていることを、書かれているとおりに請求できるようになるための伴走です。</p>
+    <div class="cta">
+      <a class="btn" href="#contact">まずは無料でご相談する</a>
+      <a class="btn btn-ghost" href="#price">料金を見る</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">お困りごと</p>
+      <h2>こんなことでお困りではありませんか</h2>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><span class="num">1</span>
+        <h3>保険会社に「1部位で」と言われ、そのまま受けている</h3>
+        <p>本来なら診断書どおりに請求できるはずの部位が、最初のお電話で決まってしまいます。</p></div>
+      <div class="card reveal"><span class="num">2</span>
+        <h3>併用できる整形外科が分からず、患者様を案内できない</h3>
+        <p>ここでつまずくと、そもそも施術に入れません。</p></div>
+      <div class="card reveal"><span class="num">3</span>
+        <h3>患者様へのご説明がうまくいかず、通院が途中で止まる</h3>
+        <p>通院回数が伸びず、お体も治りきりません。</p></div>
+      <div class="card reveal"><span class="num">4</span>
+        <h3>「健康保険で」と言われたときの切り替え方が分からない</h3>
+        <p>一括請求への変え方を知らないまま進んでしまいます。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">実績</p>
+      <h2>あるグループ院での変化</h2>
+      <p>ご導入の前後、それぞれ10件を集計したものです。</p>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><p class="big">30.8万円<br>→ 135.7万円</p><p class="cap">10件分の治療費の合計。<strong>4.41倍</strong></p></div>
+      <div class="stat reveal"><p class="big">2.2部位<br>→ 4.3部位</p><p class="cap">1件あたりの平均。1.95倍</p></div>
+      <div class="stat reveal"><p class="big">5.6回<br>→ 14.0回</p><p class="cap">1件あたりの平均通院回数。2.50倍</p></div>
+    </div>
+    <p class="note reveal">※ ご導入いただいた1つのグループ院での集計です。件数が10件と少ないため、すべての院で同じ結果になるとお約束するものではありません。</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="policy reveal">
+      <h3>はじめにお伝えしておきたいこと</h3>
+      <ul>
+        <li><strong>痛くないところを痛いことにする、はお教えしていません。</strong>診断書に基づいて、正しく請求できるようにするのが私たちの仕事です。</li>
+        <li><strong>部位を正しく取っても、ブラックリストには載りません。</strong>根拠のある請求は、保険会社との正常なやり取りです。</li>
+        <li><strong>代表だけができることではありません。</strong>これまでお教えした院は、全員できるようになっています。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bg-soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">流れ</p>
+      <h2>治療開始までの7段階</h2>
+      <p>3・4・6でつまずく院がほとんどです。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="n">1</span><div><h4>保険会社からお電話</h4><p>「1部位でお願いします」と言われるところから始まります</p></div></div>
+      <div class="step reveal"><span class="n">2</span><div><h4>患者様がご来院（問診）</h4><p>お怪我の状態を伺います</p></div></div>
+      <div class="step reveal"><span class="n">3</span><div><h4>どちらの病院にかかっているか確認</h4><p>整骨院と併用できる病院かどうかが分かれ目です</p></div></div>
+      <div class="step reveal"><span class="n">4</span><div><h4>併用できる病院へお移りいただく</h4><p>ここで患者様へのご説明が要ります</p></div></div>
+      <div class="step reveal"><span class="n">5</span><div><h4>その病院の診断書をお持ちいただく</h4><p>診断書が交渉の土台になります</p></div></div>
+      <div class="step reveal"><span class="n">6</span><div><h4>診断書をもとに保険会社と部位の交渉</h4><p>ここに必ず押さえるべき点があります</p></div></div>
+      <div class="step reveal"><span class="n">7</span><div><h4>部位を確定して施術開始</h4><p>ここまでが最初の山です</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">カリキュラム</p>
+      <h2>6ヶ月で、交通事故から店舗集客まで</h2>
+    </div>
+    <div class="tbl-wrap reveal">
+      <table>
+        <tr><th>時期</th><th>扱うこと</th></tr>
+        <tr><td>1ヶ月目</td><td>整骨院と併用できる整形の探し方／保険会社対応／部位の取り方と患者教育</td></tr>
+        <tr><td>2ヶ月目</td><td>健康保険から一括請求に変更するやり方／患者教育／他院の事例共有</td></tr>
+        <tr><td>3ヶ月目</td><td>1〜2ヶ月目の復習／交通事故の集客のやり方</td></tr>
+        <tr><td>4ヶ月目</td><td>店舗集客のリピート率の上げ方／アプリでファンをつくる</td></tr>
+        <tr><td>5ヶ月目</td><td>ホットペッパー戦略／口コミ戦略</td></tr>
+        <tr><td>6ヶ月目</td><td>Instagram集客のやり方</td></tr>
+        <tr><td>7ヶ月目以降</td><td>応用編。他院のQ&amp;A共有／院長面談／患者対応・保険会社対応のロープレ</td></tr>
+      </table>
+    </div>
+    <p class="note reveal">毎月のテーマに加えて、交通事故の個別案件のご質問はいつでもお受けします。LINE・Chatworkで代表と院長先生のグループを組み、月1回のZOOM勉強会はご希望があれば従業員の皆さま全員にご参加いただけます。</p>
+  </div>
+</section>
+
+<section class="bg-soft" id="price">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">料金</p>
+      <h2>3ヶ月・6ヶ月・12ヶ月からお選びいただけます</h2>
+    </div>
+    <div class="tbl-wrap reveal">
+      <table>
+        <tr><th>プラン</th><th>一括</th><th>12回払い</th><th>24回払い</th></tr>
+        <tr><td>3ヶ月プラン</td><td class="num-cell">600,000円</td><td class="num-cell">月々 50,000円</td><td class="num-cell">月々 25,000円</td></tr>
+        <tr><td>6ヶ月プラン</td><td class="num-cell">1,200,000円</td><td class="num-cell">月々 100,000円</td><td class="num-cell">月々 50,000円</td></tr>
+        <tr><td>12ヶ月プラン</td><td class="num-cell">2,400,000円</td><td class="num-cell">月々 200,000円</td><td class="num-cell">月々 100,000円</td></tr>
+      </table>
+    </div>
+    <p class="note reveal">※ すべて税別です。分割には手数料がかかり、利率はカード会社ごとに異なります。お支払い回数は1・3・5・6・10・12・15・18・20・24回・リボからお選びいただけます（カード会社により選べない回数がございます）。銀行振込もご利用いただけます。<br>
+    ※ コンサル期間の終了後は、月額9,900円（税込・1院）の「交通事故対応ルーム」で、質問と月1回の勉強会を続けていただけます。</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="label">お客様の声</p>
+      <h2>ご利用中の院からいただいたお言葉</h2>
+    </div>
+    <div class="voices">
+      <div class="voice reveal">お陰様で、一括4部位で取れました。本当にセミナーのお陰です。</div>
+      <div class="voice reveal">その患者さんたちが入ったら今月、交通事故の患者さんが13名になります。</div>
+      <div class="voice reveal">診断書どおりで、両肩甲骨は左右2部位いただけました。合計6部位で請求できました。</div>
+      <div class="voice reveal">お話を聞いていなかったら、3部位で泣き寝入りするところでした。</div>
+      <div class="voice reveal">当院も6部位、9部位スタートができました。</div>
+      <div class="voice reveal">初回から期待以上でびっくりしました。</div>
+    </div>
+    <p class="note reveal">※ ご利用中の院からいただいたメッセージです。院名はお出ししていません。</p>
+  </div>
+</section>
+
+<section class="cta-band" id="contact">
+  <div class="wrap">
+    <h2>いまの請求のしかたで合っているか、<br>そこを見るだけでも次の一手が見えてきます。</h2>
+    <p>まずは現在のご状況をお聞かせください。合わないと思ったものは、はっきりお伝えします。</p>
+    <a class="btn" href="mailto:shittoru.ad@gmail.com?subject=%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">無料で相談する</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">株式会社しっとる</div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((es)=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{ el.style.transitionDelay=(i%4*70)+'ms'; io.observe(el); });
+</script>
+</body>
+</html>
