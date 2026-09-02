@@ -103,6 +103,15 @@ tr:last-child td{border-bottom:0}
 
 footer{background:var(--ink);color:#96A8B2;padding:34px 0;text-align:center;font-size:.86rem}
 .note{color:var(--muted);font-size:.84rem;margin-top:18px;line-height:1.8}
+
+/* 実画面 */
+.shots{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:32px}
+.shot{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:var(--shadow);text-align:center}
+.shot img{border-radius:8px;display:block;width:100%;height:auto}
+.shot figcaption{margin-top:10px;font-size:.82rem;color:var(--muted)}
+.photo{margin-top:30px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--shadow)}
+.photo img{border-radius:8px;display:block;width:100%;height:auto}
+.photo figcaption{margin-top:12px;font-size:.86rem;color:var(--muted);text-align:center}
 </style>
 </head>
 <body>
@@ -232,6 +241,11 @@ footer{background:var(--ink);color:#96A8B2;padding:34px 0;text-align:center;font
         <p>ライバル院と違う内容を、必ず4行以上で。<strong>口コミの返信は、書いた相手より読んでいる見込みの方への広告として働きます。</strong></p></div>
     </div>
 
+    <figure class="photo reveal">
+      <img src="assets/machiai.jpg" alt="待合スペースに設けた協力企業のコーナー" loading="lazy">
+      <figcaption>ご導入いただいた院の待合スペース。協力企業の広告やチラシを、この場所に無料で置かせていただいています。</figcaption>
+    </figure>
+
     <div class="steps" style="margin-top:36px">
       <div class="step reveal"><span class="n">1</span><div><h4>協力企業を無料で宣伝する</h4><p>店内の掲示と、自院アプリの協力企業ページに載せます</p></div></div>
       <div class="step reveal"><span class="n">2</span><div><h4>協力企業が、知人に自院を紹介してくださる</h4><p>宣伝させていただいた分、自然にご紹介が返ってきます</p></div></div>
@@ -240,7 +254,14 @@ footer{background:var(--ink);color:#96A8B2;padding:34px 0;text-align:center;font
       <div class="step reveal"><span class="n">5</span><div><h4>協力企業へ優待チケットをお渡しする</h4><p>ご紹介いただいたお礼です。ここまでで一周します</p></div></div>
     </div>
 
-    <p class="note reveal">公式LINEは登録の手軽さが強みですが、通知が多く他社と一緒に流し読みされやすい面があります。気軽に入っていただくのは公式LINE、しっかり見ていただくのは自院アプリ。役割が違うので、両方を使います。</p>
+    <div class="shots">
+      <figure class="shot reveal"><img src="assets/app-home.jpg" alt="自院アプリのホーム画面" loading="lazy"><figcaption>アプリのホーム画面</figcaption></figure>
+      <figure class="shot reveal"><img src="assets/app-coupon.jpg" alt="アプリのクーポン画面" loading="lazy"><figcaption>クーポン</figcaption></figure>
+      <figure class="shot reveal"><img src="assets/app-stamp.jpg" alt="アプリのスタンプカード画面" loading="lazy"><figcaption>スタンプカード</figcaption></figure>
+      <figure class="shot reveal"><img src="assets/kuchikomi.jpg" alt="口コミへの返信の実例" loading="lazy"><figcaption>口コミ返信の実例（お名前と院名は伏せています）</figcaption></figure>
+    </div>
+
+    <p class="note reveal">上はご導入いただいた院で実際に動いている画面です。公式LINEは登録の手軽さが強みですが、通知が多く他社と一緒に流し読みされやすい面があります。気軽に入っていただくのは公式LINE、しっかり見ていただくのは自院アプリ。役割が違うので、両方を使います。</p>
   </div>
 </section>
 
